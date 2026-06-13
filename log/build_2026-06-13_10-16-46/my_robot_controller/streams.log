@@ -1,0 +1,30 @@
+[3.456s] Invoking command in '/home/hrishikesh/ros2_ws/src/my_robot_controller': PYTHONPATH=/home/hrishikesh/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hrishikesh/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/hrishikesh/ros2_ws/build/my_robot_controller/build install --record /home/hrishikesh/ros2_ws/build/my_robot_controller/install.log --single-version-externally-managed install_data
+[4.702s] running egg_info
+[4.705s] creating ../../build/my_robot_controller/my_robot_controller.egg-info
+[4.705s] writing ../../build/my_robot_controller/my_robot_controller.egg-info/PKG-INFO
+[4.706s] writing dependency_links to ../../build/my_robot_controller/my_robot_controller.egg-info/dependency_links.txt
+[4.707s] writing entry points to ../../build/my_robot_controller/my_robot_controller.egg-info/entry_points.txt
+[4.708s] writing requirements to ../../build/my_robot_controller/my_robot_controller.egg-info/requires.txt
+[4.708s] writing top-level names to ../../build/my_robot_controller/my_robot_controller.egg-info/top_level.txt
+[4.708s] writing manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[4.715s] reading manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[4.719s] writing manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[4.720s] running build
+[4.721s] running build_py
+[4.721s] creating /home/hrishikesh/ros2_ws/build/my_robot_controller/build
+[4.722s] creating /home/hrishikesh/ros2_ws/build/my_robot_controller/build/lib
+[4.722s] creating /home/hrishikesh/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller
+[4.722s] copying my_robot_controller/__init__.py -> /home/hrishikesh/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller
+[4.723s] running install
+[4.724s] running install_lib
+[4.728s] creating /home/hrishikesh/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[4.728s] copying /home/hrishikesh/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/__init__.py -> /home/hrishikesh/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[4.731s] byte-compiling /home/hrishikesh/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/__init__.py to __init__.cpython-310.pyc
+[4.732s] running install_data
+[4.732s] copying resource/my_robot_controller -> /home/hrishikesh/ros2_ws/install/my_robot_controller/share/ament_index/resource_index/packages
+[4.749s] copying package.xml -> /home/hrishikesh/ros2_ws/install/my_robot_controller/share/my_robot_controller
+[4.750s] running install_egg_info
+[4.757s] Copying ../../build/my_robot_controller/my_robot_controller.egg-info to /home/hrishikesh/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller-0.0.0-py3.10.egg-info
+[4.761s] running install_scripts
+[4.848s] writing list of installed files to '/home/hrishikesh/ros2_ws/build/my_robot_controller/install.log'
+[4.956s] Invoked command in '/home/hrishikesh/ros2_ws/src/my_robot_controller' returned '0': PYTHONPATH=/home/hrishikesh/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hrishikesh/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/hrishikesh/ros2_ws/build/my_robot_controller/build install --record /home/hrishikesh/ros2_ws/build/my_robot_controller/install.log --single-version-externally-managed install_data
