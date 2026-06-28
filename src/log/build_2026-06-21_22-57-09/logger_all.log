@@ -1,0 +1,117 @@
+[1.095s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[1.096s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x702fa2c61c30>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x702fa2c61780>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x702fa2c61780>>, mixin_verb=('build',))
+[2.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.318s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.318s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.318s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.318s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.318s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hrishikesh/ros2_ws/src'
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.458s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.458s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.459s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.459s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.459s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.460s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.460s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.460s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.461s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.461s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.461s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.462s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.462s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.462s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.463s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[2.463s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'ignore'
+[2.463s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'ignore_ament_install'
+[2.464s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['colcon_pkg']
+[2.464s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'colcon_pkg'
+[2.464s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['colcon_meta']
+[2.464s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'colcon_meta'
+[2.464s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['ros']
+[2.465s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'ros'
+[2.504s] DEBUG:colcon.colcon_core.package_identification:Package 'my_robot_controller' with type 'ros.ament_python' and name 'my_robot_controller'
+[2.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.743s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.743s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.873s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/hrishikesh/ros2_ws/install
+[2.878s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[2.885s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[4.943s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_args' from command line to 'None'
+[4.944s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target' from command line to 'None'
+[4.944s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.944s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[4.944s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[4.944s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[4.944s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[4.944s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[4.945s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.945s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hrishikesh/ros2_ws/src/build/my_robot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hrishikesh/ros2_ws/src/install/my_robot_controller', 'merge_install': False, 'path': '/home/hrishikesh/ros2_ws/src/my_robot_controller', 'symlink_install': True, 'test_result_base': None}
+[4.945s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[4.949s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[4.950s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/hrishikesh/ros2_ws/src/my_robot_controller' with build type 'ament_python'
+[4.950s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'ament_prefix_path')
+[5.018s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[5.018s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.ps1'
+[5.039s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.dsv'
+[5.062s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.sh'
+[5.067s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.067s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.413s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/hrishikesh/ros2_ws/src/my_robot_controller'
+[6.414s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.415s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.426s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hrishikesh/ros2_ws/src/build/my_robot_controller': PYTHONPATH=/home/hrishikesh/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hrishikesh/ros2_ws/src/build/my_robot_controller/build --no-deps symlink_data
+[10.962s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'pythonpath_develop')
+[10.964s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hrishikesh/ros2_ws/src/build/my_robot_controller/share/my_robot_controller/hook/pythonpath_develop.ps1'
+[10.967s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hrishikesh/ros2_ws/src/build/my_robot_controller' returned '0': PYTHONPATH=/home/hrishikesh/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hrishikesh/ros2_ws/src/build/my_robot_controller/build --no-deps symlink_data
+[10.968s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hrishikesh/ros2_ws/src/build/my_robot_controller/share/my_robot_controller/hook/pythonpath_develop.dsv'
+[10.970s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hrishikesh/ros2_ws/src/build/my_robot_controller/share/my_robot_controller/hook/pythonpath_develop.sh'
+[11.059s] Level 1:colcon.colcon_core.environment:checking '/home/hrishikesh/ros2_ws/src/install/my_robot_controller' for CMake module files
+[11.060s] Level 1:colcon.colcon_core.environment:checking '/home/hrishikesh/ros2_ws/src/install/my_robot_controller' for CMake config files
+[11.063s] Level 1:colcon.colcon_core.environment:checking '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib'
+[11.063s] Level 1:colcon.colcon_core.environment:checking '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/bin'
+[11.064s] Level 1:colcon.colcon_core.environment:checking '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/pkgconfig/my_robot_controller.pc'
+[11.065s] Level 1:colcon.colcon_core.environment:checking '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages'
+[11.065s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'pythonpath')
+[11.066s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.ps1'
+[11.068s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.dsv'
+[11.069s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.sh'
+[11.073s] Level 1:colcon.colcon_core.environment:checking '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/bin'
+[11.073s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_controller)
+[11.075s] INFO:colcon.colcon_core.shell:Creating package script '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.ps1'
+[11.084s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.dsv'
+[11.087s] INFO:colcon.colcon_core.shell:Creating package script '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.sh'
+[11.107s] INFO:colcon.colcon_core.shell:Creating package script '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.bash'
+[11.144s] INFO:colcon.colcon_core.shell:Creating package script '/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.zsh'
+[11.155s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/colcon-core/packages/my_robot_controller)
+[11.156s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[11.158s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[11.159s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[11.159s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[11.226s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[11.227s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[11.227s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[11.306s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[11.308s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hrishikesh/ros2_ws/src/install/local_setup.ps1'
+[11.312s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hrishikesh/ros2_ws/src/install/_local_setup_util_ps1.py'
+[11.320s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hrishikesh/ros2_ws/src/install/setup.ps1'
+[11.326s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hrishikesh/ros2_ws/src/install/local_setup.sh'
+[11.329s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hrishikesh/ros2_ws/src/install/_local_setup_util_sh.py'
+[11.331s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hrishikesh/ros2_ws/src/install/setup.sh'
+[11.337s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hrishikesh/ros2_ws/src/install/local_setup.bash'
+[11.340s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hrishikesh/ros2_ws/src/install/setup.bash'
+[11.345s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hrishikesh/ros2_ws/src/install/local_setup.zsh'
+[11.348s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hrishikesh/ros2_ws/src/install/setup.zsh'

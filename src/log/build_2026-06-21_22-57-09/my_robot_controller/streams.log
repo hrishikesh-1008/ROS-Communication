@@ -1,0 +1,26 @@
+[3.474s] Invoking command in '/home/hrishikesh/ros2_ws/src/build/my_robot_controller': PYTHONPATH=/home/hrishikesh/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hrishikesh/ros2_ws/src/build/my_robot_controller/build --no-deps symlink_data
+[4.878s] running develop
+[5.830s] running egg_info
+[5.830s] creating my_robot_controller.egg-info
+[5.831s] writing my_robot_controller.egg-info/PKG-INFO
+[5.833s] writing dependency_links to my_robot_controller.egg-info/dependency_links.txt
+[5.834s] writing entry points to my_robot_controller.egg-info/entry_points.txt
+[5.834s] writing requirements to my_robot_controller.egg-info/requires.txt
+[5.835s] writing top-level names to my_robot_controller.egg-info/top_level.txt
+[5.836s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[5.847s] reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[5.850s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[5.856s] running build_ext
+[5.857s] Creating /home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages/my-robot-controller.egg-link (link to .)
+[5.861s] Installing draw_circle script to /home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.861s] Installing pose_subscriber= script to /home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.862s] Installing test_node script to /home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.864s] 
+[5.865s] Installed /home/hrishikesh/ros2_ws/src/build/my_robot_controller
+[5.865s] running symlink_data
+[5.866s] creating /home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/ament_index
+[5.867s] creating /home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/ament_index/resource_index
+[5.867s] creating /home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/ament_index/resource_index/packages
+[5.868s] symbolically linking /home/hrishikesh/ros2_ws/src/build/my_robot_controller/resource/my_robot_controller -> /home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/ament_index/resource_index/packages
+[5.868s] symbolically linking /home/hrishikesh/ros2_ws/src/build/my_robot_controller/package.xml -> /home/hrishikesh/ros2_ws/src/install/my_robot_controller/share/my_robot_controller
+[6.015s] Invoked command in '/home/hrishikesh/ros2_ws/src/build/my_robot_controller' returned '0': PYTHONPATH=/home/hrishikesh/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hrishikesh/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hrishikesh/ros2_ws/src/build/my_robot_controller/build --no-deps symlink_data

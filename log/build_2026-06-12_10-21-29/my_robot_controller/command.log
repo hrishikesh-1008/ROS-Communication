@@ -1,6 +1,0 @@
-Invoking command in '/home/hrishikesh/ros2_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hrishikesh/ros2_ws/src/my_robot_controller -DCMAKE_INSTALL_PREFIX=/home/hrishikesh/ros2_ws/install/my_robot_controller
-Invoked command in '/home/hrishikesh/ros2_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hrishikesh/ros2_ws/src/my_robot_controller -DCMAKE_INSTALL_PREFIX=/home/hrishikesh/ros2_ws/install/my_robot_controller
-Invoking command in '/home/hrishikesh/ros2_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hrishikesh/ros2_ws/build/my_robot_controller -- -j8 -l8
-Invoked command in '/home/hrishikesh/ros2_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hrishikesh/ros2_ws/build/my_robot_controller -- -j8 -l8
-Invoking command in '/home/hrishikesh/ros2_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hrishikesh/ros2_ws/build/my_robot_controller
-Invoked command in '/home/hrishikesh/ros2_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hrishikesh/ros2_ws/build/my_robot_controller
